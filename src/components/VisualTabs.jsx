@@ -98,6 +98,7 @@ export default function VisualTabs({ visuals, onOpenLightbox }) {
                       src={item.src}
                       alt={item.title}
                       loading="lazy"
+                      decoding="async"
                       className="h-auto w-full object-contain transition-transform duration-300 ease-out group-hover:scale-[1.02]"
                     />
                     <span className="absolute right-3 top-3 inline-flex h-9 w-9 items-center justify-center rounded-full bg-bg-primary/90 text-accent-gold shadow-sm ring-1 ring-border-subtle transition-transform duration-200 group-hover:scale-110">
@@ -111,6 +112,7 @@ export default function VisualTabs({ visuals, onOpenLightbox }) {
                     src={item.src}
                     alt={item.title}
                     loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover transition-transform duration-400 ease-out group-hover:scale-[1.03]"
                   />
                   <span className="absolute right-3.5 top-3.5 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white backdrop-blur-xs transition-transform duration-200 group-hover:scale-110">

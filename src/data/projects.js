@@ -17,8 +17,8 @@ export const PROFILE = {
   ],
   cvUrl: asset('Ilili_Tajudin_Portfolio.pdf'),
   portraits: {
-    studio: asset('images/profile/ilili-portrait-studio.jpg'),
-    evening: asset('images/profile/ilili-portrait-evening.jpg'),
+    studio: asset('images/profile/ilili-portrait-studio.webp'),
+    evening: asset('images/profile/ilili-portrait-evening.webp'),
   },
 };
 
@@ -96,7 +96,8 @@ export const PROJECTS = [
     software: 'Revit, AutoCAD, Lumion, Photoshop',
     conceptTitle: 'Connectivity Through Spaces',
     featured: false,
-    heroImage: asset('images/mixed-use-building/render-01.jpg'),
+    heroImage: asset('images/mixed-use-building/render-01.webp'),
+    cardImage: asset('images/mixed-use-building/render-01-thumb.webp'),
     cardCaption: 'Ethiopia — Connectivity Through Spaces',
     summary:
       'A multi-level urban infill development weaving retail podiums, flexible office suites, and private residential terraces around a shaded social courtyard.',
@@ -112,7 +113,7 @@ export const PROJECTS = [
     visuals: {
       renders: [
         {
-          src: asset('images/mixed-use-building/render-01.jpg'),
+          src: asset('images/mixed-use-building/render-01.webp'),
           title: 'Exterior Courtyard & Facade Perspective',
           caption: 'Interconnected commercial podium and shaded residential volumes.',
         },
@@ -156,7 +157,8 @@ export const PROJECTS = [
     software: 'Revit, SketchUp, Lumion, AutoCAD',
     conceptTitle: 'Urban & Landscape Integration',
     featured: false,
-    heroImage: asset('images/arba-minch-bus-terminal/render-01.jpg'),
+    heroImage: asset('images/arba-minch-bus-terminal/render-01.webp'),
+    cardImage: asset('images/arba-minch-bus-terminal/render-01-thumb.webp'),
     cardCaption: 'Kulfo Square, Arba Minch — Urban & Landscape Integration',
     summary:
       'A civic transit interchange at Kulfo Square organized through terraced public plazas, shaded boarding bays, and intuitive pedestrian-vehicular separation.',
@@ -172,7 +174,7 @@ export const PROJECTS = [
     visuals: {
       renders: [
         {
-          src: asset('images/arba-minch-bus-terminal/render-01.jpg'),
+          src: asset('images/arba-minch-bus-terminal/render-01.webp'),
           title: 'Aerial Terminal & Terraced Plaza View',
           caption: 'Sweeping cantilevered canopies and vegetated pedestrian concourse at Kulfo Square.',
         },
@@ -216,7 +218,8 @@ export const PROJECTS = [
     software: 'Revit, SketchUp, Lumion',
     conceptTitle: 'Confluence',
     featured: true,
-    heroImage: asset('images/convention-exhibition-center/render-01.jpg'),
+    heroImage: asset('images/convention-exhibition-center/render-01.webp'),
+    cardImage: asset('images/convention-exhibition-center/render-01-thumb.webp'),
     cardCaption: 'Shecha, Arba Minch — Civic & Cultural Confluence',
     summary:
       'A landmark long-span cultural and conference complex overlooking Lakes Abaya and Chamo, merging Dorze weaving geometry with contemporary structural shell trusses.',
@@ -232,7 +235,7 @@ export const PROJECTS = [
     visuals: {
       renders: [
         {
-          src: asset('images/convention-exhibition-center/render-01.jpg'),
+          src: asset('images/convention-exhibition-center/render-01.webp'),
           title: 'Aerial Golden Hour Render',
           caption: 'Dorze-inspired ribbed shell roof, glass dome skylight, and arrival plaza fountain.',
         },
@@ -276,7 +279,8 @@ export const PROJECTS = [
     software: 'Revit, SketchUp, Lumion, AutoCAD',
     conceptTitle: 'Natural Continuity & Low-Cost Design',
     featured: true,
-    heroImage: asset('images/arba-minch-eco-resort/render-01.jpg'),
+    heroImage: asset('images/arba-minch-eco-resort/render-01.webp'),
+    cardImage: asset('images/arba-minch-eco-resort/render-01-thumb.webp'),
     cardCaption: 'RESORT — Arba Minch, Ethiopia',
     summary:
       'A low-impact hospitality retreat built with compressed stabilized earth blocks (CSEB), local timber, and deep overhanging roofs tuned for passive thermal comfort.',
@@ -292,7 +296,7 @@ export const PROJECTS = [
     visuals: {
       renders: [
         {
-          src: asset('images/arba-minch-eco-resort/render-01.jpg'),
+          src: asset('images/arba-minch-eco-resort/render-01.webp'),
           title: 'Poolside Clubhouse & Timber Pavilion',
           caption: 'Warm timber gable framing, CSEB walls, and tropical pool deck.',
         },
@@ -336,7 +340,8 @@ export const PROJECTS = [
     software: 'AutoCAD, Revit, SketchUp, Lumion',
     conceptTitle: 'Contemporary Urban Rhythm',
     featured: true,
-    heroImage: asset('images/g4-mixed-use-building/render-01.jpg'),
+    heroImage: asset('images/g4-mixed-use-building/render-01.webp'),
+    cardImage: asset('images/g4-mixed-use-building/render-01-thumb.webp'),
     cardCaption: 'MIXED-USE — Contemporary Urban Infill',
     summary:
       'A commissioned five-story urban commercial and apartment building integrating ground-floor retail shops, a bank branch, first-floor cafe terrace, and upper residences.',
@@ -352,7 +357,7 @@ export const PROJECTS = [
     visuals: {
       renders: [
         {
-          src: asset('images/g4-mixed-use-building/render-01.jpg'),
+          src: asset('images/g4-mixed-use-building/render-01.webp'),
           title: 'Street Perspective Render',
           caption: 'Five-story white and charcoal facade with ground retail and cantilevered balconies.',
         },
@@ -396,7 +401,8 @@ export const PROJECTS = [
     software: 'SketchUp, AutoCAD, Lumion, Photoshop',
     conceptTitle: 'Warm Luxury & Ergonomic Flow',
     featured: true,
-    heroImage: asset('images/beauty-salon-spa-adama/render-01.jpg'),
+    heroImage: asset('images/beauty-salon-spa-adama/render-01.webp'),
+    cardImage: asset('images/beauty-salon-spa-adama/render-01-thumb.webp'),
     cardCaption: 'INTERIOR — Adama, Ethiopia',
     summary:
       'A serene, warm-lit beauty salon and spa interior in Adama balancing bespoke fluted oak millwork, backlit arched mirrors, and efficient acoustic treatment zoning.',
@@ -412,7 +418,7 @@ export const PROJECTS = [
     visuals: {
       renders: [
         {
-          src: asset('images/beauty-salon-spa-adama/render-01.jpg'),
+          src: asset('images/beauty-salon-spa-adama/render-01.webp'),
           title: 'Main Styling Hall & Central Reception',
           caption: 'Fluted wood slat walls, backlit circular mirrors, and warm travertine floor.',
         },

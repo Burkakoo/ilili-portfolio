@@ -60,6 +60,10 @@ function ProjectDetailContent({ slug }) {
           <img
             src={project.heroImage}
             alt={project.title}
+            width={1376}
+            height={768}
+            fetchPriority="high"
+            decoding="sync"
             className="absolute inset-0 h-full w-full object-cover"
           />
           <div

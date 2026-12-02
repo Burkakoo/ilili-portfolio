@@ -141,6 +141,7 @@ function LightboxDialog({ items, initialIndex, onClose }) {
           <img
             src={current.src}
             alt={current.title}
+            decoding="async"
             className="max-h-[78vh] w-auto max-w-full rounded-lg object-contain mx-auto select-none"
           />
         </div>

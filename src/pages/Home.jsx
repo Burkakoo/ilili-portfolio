@@ -18,6 +18,10 @@ export default function Home() {
           <img
             src={heroProject.heroImage}
             alt="Long-Span Convention & Exhibition Center — Designed by Ilili Tajudin"
+            width={1376}
+            height={768}
+            fetchPriority="high"
+            decoding="sync"
             className="absolute inset-0 h-full w-full object-cover"
           />
           <div
@@ -95,7 +99,10 @@ export default function Home() {
                 <img
                   src={PROFILE.portraits.studio}
                   alt={`${PROFILE.name} — ${PROFILE.title}`}
+                  width={640}
+                  height={640}
                   loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover object-top"
                 />
               </div>
