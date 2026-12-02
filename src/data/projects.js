@@ -1,3 +1,5 @@
+const asset = (p) => `${import.meta.env.BASE_URL}${p.replace(/^\//, '')}`;
+
 export const PROFILE = {
   name: 'Ilili Tajudin',
   wordmark: 'ILILI TAJUDIN',
@@ -13,10 +15,10 @@ export const PROFILE = {
     { label: 'Instagram', handle: '@elillytaj9', url: 'https://instagram.com/elillytaj9' },
     { label: 'Telegram', handle: '@Elilly_taj', url: 'https://t.me/Elilly_taj' },
   ],
-  cvUrl: '/Ilili_Tajudin_Portfolio.pdf',
+  cvUrl: asset('Ilili_Tajudin_Portfolio.pdf'),
   portraits: {
-    studio: '/images/profile/ilili-portrait-studio.jpg',
-    evening: '/images/profile/ilili-portrait-evening.jpg',
+    studio: asset('images/profile/ilili-portrait-studio.jpg'),
+    evening: asset('images/profile/ilili-portrait-evening.jpg'),
   },
 };
 
@@ -94,7 +96,7 @@ export const PROJECTS = [
     software: 'Revit, AutoCAD, Lumion, Photoshop',
     conceptTitle: 'Connectivity Through Spaces',
     featured: false,
-    heroImage: '/images/mixed-use-building/render-01.jpg',
+    heroImage: asset('images/mixed-use-building/render-01.jpg'),
     cardCaption: 'Ethiopia — Connectivity Through Spaces',
     summary:
       'A multi-level urban infill development weaving retail podiums, flexible office suites, and private residential terraces around a shaded social courtyard.',
@@ -110,31 +112,31 @@ export const PROJECTS = [
     visuals: {
       renders: [
         {
-          src: '/images/mixed-use-building/render-01.jpg',
+          src: asset('images/mixed-use-building/render-01.jpg'),
           title: 'Exterior Courtyard & Facade Perspective',
           caption: 'Interconnected commercial podium and shaded residential volumes.',
         },
       ],
       floorPlans: [
         {
-          src: '/images/mixed-use-building/plan-01.svg',
+          src: asset('images/mixed-use-building/plan-01.svg'),
           title: 'Ground Floor Commercial & Atrium Plan',
           caption: 'Retail bays, central pedestrian plaza, and vertical circulation cores.',
         },
         {
-          src: '/images/mixed-use-building/plan-02.svg',
+          src: asset('images/mixed-use-building/plan-02.svg'),
           title: 'Typical Office & Residential Floor Plan',
           caption: 'Dual-aspect studio/office modules flanking the sky-bridge courtyard.',
         },
       ],
       elevations: [
         {
-          src: '/images/mixed-use-building/elevation-01.svg',
+          src: asset('images/mixed-use-building/elevation-01.svg'),
           title: 'South Street Elevation',
           caption: 'Double-height retail plinth with timber and stone brise-soleil rhythm.',
         },
         {
-          src: '/images/mixed-use-building/section-01.svg',
+          src: asset('images/mixed-use-building/section-01.svg'),
           title: 'Longitudinal Section A–A',
           caption: 'Stacked program separation and daylight atrium shaft.',
         },
@@ -154,7 +156,7 @@ export const PROJECTS = [
     software: 'Revit, SketchUp, Lumion, AutoCAD',
     conceptTitle: 'Urban & Landscape Integration',
     featured: false,
-    heroImage: '/images/arba-minch-bus-terminal/render-01.jpg',
+    heroImage: asset('images/arba-minch-bus-terminal/render-01.jpg'),
     cardCaption: 'Kulfo Square, Arba Minch — Urban & Landscape Integration',
     summary:
       'A civic transit interchange at Kulfo Square organized through terraced public plazas, shaded boarding bays, and intuitive pedestrian-vehicular separation.',
@@ -170,31 +172,31 @@ export const PROJECTS = [
     visuals: {
       renders: [
         {
-          src: '/images/arba-minch-bus-terminal/render-01.jpg',
+          src: asset('images/arba-minch-bus-terminal/render-01.jpg'),
           title: 'Aerial Terminal & Terraced Plaza View',
           caption: 'Sweeping cantilevered canopies and vegetated pedestrian concourse at Kulfo Square.',
         },
       ],
       floorPlans: [
         {
-          src: '/images/arba-minch-bus-terminal/plan-01.svg',
+          src: asset('images/arba-minch-bus-terminal/plan-01.svg'),
           title: 'Site & Ground Concourse Masterplan',
           caption: 'Bus arrival/departure bays, ticketing concourse, and landscaped waiting terraces.',
         },
         {
-          src: '/images/arba-minch-bus-terminal/plan-02.svg',
+          src: asset('images/arba-minch-bus-terminal/plan-02.svg'),
           title: 'Upper Mezzanine & Administration Plan',
           caption: 'Terminal operations control, driver lounge, and overlooking passenger cafe.',
         },
       ],
       elevations: [
         {
-          src: '/images/arba-minch-bus-terminal/elevation-01.svg',
+          src: asset('images/arba-minch-bus-terminal/elevation-01.svg'),
           title: 'Kulfo Square Approach Elevation',
           caption: 'Rhythmic timber-louver canopy profile and public plaza steps.',
         },
         {
-          src: '/images/arba-minch-bus-terminal/section-01.svg',
+          src: asset('images/arba-minch-bus-terminal/section-01.svg'),
           title: 'Cross Section Through Concourse & Bays',
           caption: 'Stack-ventilation roof monitor and cantilevered shelter overhang.',
         },
@@ -214,7 +216,7 @@ export const PROJECTS = [
     software: 'Revit, SketchUp, Lumion',
     conceptTitle: 'Confluence',
     featured: true,
-    heroImage: '/images/convention-exhibition-center/render-01.jpg',
+    heroImage: asset('images/convention-exhibition-center/render-01.jpg'),
     cardCaption: 'Shecha, Arba Minch — Civic & Cultural Confluence',
     summary:
       'A landmark long-span cultural and conference complex overlooking Lakes Abaya and Chamo, merging Dorze weaving geometry with contemporary structural shell trusses.',
@@ -230,31 +232,31 @@ export const PROJECTS = [
     visuals: {
       renders: [
         {
-          src: '/images/convention-exhibition-center/render-01.jpg',
+          src: asset('images/convention-exhibition-center/render-01.jpg'),
           title: 'Aerial Golden Hour Render',
           caption: 'Dorze-inspired ribbed shell roof, glass dome skylight, and arrival plaza fountain.',
         },
       ],
       floorPlans: [
         {
-          src: '/images/convention-exhibition-center/plan-01.svg',
+          src: asset('images/convention-exhibition-center/plan-01.svg'),
           title: 'Ground Floor Exhibition & Plenary Plan',
           caption: 'Main exhibition hall, 1,200-seat auditorium, VIP suites, and confluence lobby.',
         },
         {
-          src: '/images/convention-exhibition-center/plan-02.svg',
+          src: asset('images/convention-exhibition-center/plan-02.svg'),
           title: 'First Floor Gallery & Conference Suites',
           caption: 'Breakout seminar rooms, press terrace, and mezzanine overlooking the atrium.',
         },
       ],
       elevations: [
         {
-          src: '/images/convention-exhibition-center/elevation-01.svg',
+          src: asset('images/convention-exhibition-center/elevation-01.svg'),
           title: 'Lakeside East Elevation',
           caption: 'Sweeping shell curvature framing the Rift Valley horizon.',
         },
         {
-          src: '/images/convention-exhibition-center/section-01.svg',
+          src: asset('images/convention-exhibition-center/section-01.svg'),
           title: 'Long-Span Shell Truss Section',
           caption: 'Structural rib geometry, geodesic dome skylight, and acoustic hall profile.',
         },
@@ -274,7 +276,7 @@ export const PROJECTS = [
     software: 'Revit, SketchUp, Lumion, AutoCAD',
     conceptTitle: 'Natural Continuity & Low-Cost Design',
     featured: true,
-    heroImage: '/images/arba-minch-eco-resort/render-01.jpg',
+    heroImage: asset('images/arba-minch-eco-resort/render-01.jpg'),
     cardCaption: 'RESORT — Arba Minch, Ethiopia',
     summary:
       'A low-impact hospitality retreat built with compressed stabilized earth blocks (CSEB), local timber, and deep overhanging roofs tuned for passive thermal comfort.',
@@ -290,31 +292,31 @@ export const PROJECTS = [
     visuals: {
       renders: [
         {
-          src: '/images/arba-minch-eco-resort/render-01.jpg',
+          src: asset('images/arba-minch-eco-resort/render-01.jpg'),
           title: 'Poolside Clubhouse & Timber Pavilion',
           caption: 'Warm timber gable framing, CSEB walls, and tropical pool deck.',
         },
       ],
       floorPlans: [
         {
-          src: '/images/arba-minch-eco-resort/plan-01.svg',
+          src: asset('images/arba-minch-eco-resort/plan-01.svg'),
           title: 'Resort Clubhouse & Pool Deck Plan',
           caption: 'Open-air dining veranda, reception lounge, kitchen service core, and pool terrace.',
         },
         {
-          src: '/images/arba-minch-eco-resort/plan-02.svg',
+          src: asset('images/arba-minch-eco-resort/plan-02.svg'),
           title: 'Typical Guest Bungalow Plan',
           caption: 'Private shaded veranda, cross-ventilated suite, and garden court bathroom.',
         },
       ],
       elevations: [
         {
-          src: '/images/arba-minch-eco-resort/elevation-01.svg',
+          src: asset('images/arba-minch-eco-resort/elevation-01.svg'),
           title: 'Poolfront South Elevation',
           caption: 'Layered timber roof overhangs and full-height folding glass doors.',
         },
         {
-          src: '/images/arba-minch-eco-resort/section-01.svg',
+          src: asset('images/arba-minch-eco-resort/section-01.svg'),
           title: 'Passive Cooling Cross Section',
           caption: 'Prevailing breeze intake, high ridge exhaust, and CSEB thermal wall assembly.',
         },
@@ -334,7 +336,7 @@ export const PROJECTS = [
     software: 'AutoCAD, Revit, SketchUp, Lumion',
     conceptTitle: 'Contemporary Urban Rhythm',
     featured: true,
-    heroImage: '/images/g4-mixed-use-building/render-01.jpg',
+    heroImage: asset('images/g4-mixed-use-building/render-01.jpg'),
     cardCaption: 'MIXED-USE — Contemporary Urban Infill',
     summary:
       'A commissioned five-story urban commercial and apartment building integrating ground-floor retail shops, a bank branch, first-floor cafe terrace, and upper residences.',
@@ -350,31 +352,31 @@ export const PROJECTS = [
     visuals: {
       renders: [
         {
-          src: '/images/g4-mixed-use-building/render-01.jpg',
+          src: asset('images/g4-mixed-use-building/render-01.jpg'),
           title: 'Street Perspective Render',
           caption: 'Five-story white and charcoal facade with ground retail and cantilevered balconies.',
         },
       ],
       floorPlans: [
         {
-          src: '/images/g4-mixed-use-building/plan-01.svg',
+          src: asset('images/g4-mixed-use-building/plan-01.svg'),
           title: 'Ground Floor Bank & Retail Plan',
           caption: 'Corner bank branch, commercial shops, parking apron, and rear residential stair/lift core.',
         },
         {
-          src: '/images/g4-mixed-use-building/plan-02.svg',
+          src: asset('images/g4-mixed-use-building/plan-02.svg'),
           title: 'Typical Residential Floor Plan (2nd–4th)',
           caption: 'Two 3-bedroom apartments per floor with private balconies and daylight shafts.',
         },
       ],
       elevations: [
         {
-          src: '/images/g4-mixed-use-building/elevation-01.svg',
+          src: asset('images/g4-mixed-use-building/elevation-01.svg'),
           title: 'Front Street Elevation',
           caption: 'Proportioned fenestration grid and recessed charcoal balcony frames.',
         },
         {
-          src: '/images/g4-mixed-use-building/section-01.svg',
+          src: asset('images/g4-mixed-use-building/section-01.svg'),
           title: 'Building Section Through Core',
           caption: 'Vertical stair/elevator core and 3.6m ground commercial clearance.',
         },
@@ -394,7 +396,7 @@ export const PROJECTS = [
     software: 'SketchUp, AutoCAD, Lumion, Photoshop',
     conceptTitle: 'Warm Luxury & Ergonomic Flow',
     featured: true,
-    heroImage: '/images/beauty-salon-spa-adama/render-01.jpg',
+    heroImage: asset('images/beauty-salon-spa-adama/render-01.jpg'),
     cardCaption: 'INTERIOR — Adama, Ethiopia',
     summary:
       'A serene, warm-lit beauty salon and spa interior in Adama balancing bespoke fluted oak millwork, backlit arched mirrors, and efficient acoustic treatment zoning.',
@@ -410,31 +412,31 @@ export const PROJECTS = [
     visuals: {
       renders: [
         {
-          src: '/images/beauty-salon-spa-adama/render-01.jpg',
+          src: asset('images/beauty-salon-spa-adama/render-01.jpg'),
           title: 'Main Styling Hall & Central Reception',
           caption: 'Fluted wood slat walls, backlit circular mirrors, and warm travertine floor.',
         },
       ],
       floorPlans: [
         {
-          src: '/images/beauty-salon-spa-adama/plan-01.svg',
+          src: asset('images/beauty-salon-spa-adama/plan-01.svg'),
           title: 'Interior Furniture & Zoning Plan',
           caption: 'Reception, 6 styling stations, central nail bar, wash lounge, and private spa rooms.',
         },
         {
-          src: '/images/beauty-salon-spa-adama/plan-02.svg',
+          src: asset('images/beauty-salon-spa-adama/plan-02.svg'),
           title: 'Reflected Ceiling & Lighting Plan',
           caption: 'Recessed linear cove tracks, halo mirror circuits, and acoustic ceiling baffles.',
         },
       ],
       elevations: [
         {
-          src: '/images/beauty-salon-spa-adama/elevation-01.svg',
+          src: asset('images/beauty-salon-spa-adama/elevation-01.svg'),
           title: 'Styling Wall Interior Elevation',
           caption: 'Fluted oak paneling rhythm, recessed product niches, and arched mirror details.',
         },
         {
-          src: '/images/beauty-salon-spa-adama/section-01.svg',
+          src: asset('images/beauty-salon-spa-adama/section-01.svg'),
           title: 'Longitudinal Interior Section',
           caption: 'Ceiling cove drop heights and spatial flow toward private spa suites.',
         },
