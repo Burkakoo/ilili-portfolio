@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620">
+  <rect width="1000" height="620" fill="#FFFFFF"/>
+  <rect x="24" y="24" width="952" height="572" fill="none" stroke="#E5E2DC" stroke-width="1.5"/>
+  <!-- Level Datum Lines -->
+  
+    <line x1="70" y1="430" x2="930" y2="430" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+    <text x="65" y="434" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#5A5A5A">±0.00 GL</text>
+  
+    <line x1="70" y1="350" x2="930" y2="350" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+    <text x="65" y="354" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#5A5A5A">+3.60 FL1</text>
+  
+    <line x1="70" y1="270" x2="930" y2="270" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+    <text x="65" y="274" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#5A5A5A">+7.20 FL2</text>
+  
+    <line x1="70" y1="190" x2="930" y2="190" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+    <text x="65" y="194" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#5A5A5A">+10.80 ROOF</text>
+  
+  <!-- Ground Line -->
+  <line x1="70" y1="430" x2="930" y2="430" stroke="#1A1A1A" stroke-width="3.6"/>
+  
+      <polygon points="150,275 380,165 610,275" fill="#F3F0EA" stroke="#1A1A1A" stroke-width="2.8"/>
+      <polygon points="480,275 680,185 870,275" fill="#F3F0EA" stroke="#1A1A1A" stroke-width="2.8"/>
+      <rect x="190" y="275" width="640" height="155" fill="#FAF9F6" stroke="#1A1A1A" stroke-width="2.6"/>
+      <rect x="240" y="295" width="55" height="135" fill="#EBF4F6" stroke="#1A1A1A" stroke-width="1.3"/><rect x="330" y="295" width="55" height="135" fill="#EBF4F6" stroke="#1A1A1A" stroke-width="1.3"/><rect x="420" y="295" width="55" height="135" fill="#EBF4F6" stroke="#1A1A1A" stroke-width="1.3"/><rect x="510" y="295" width="55" height="135" fill="#EBF4F6" stroke="#1A1A1A" stroke-width="1.3"/><rect x="600" y="295" width="55" height="135" fill="#EBF4F6" stroke="#1A1A1A" stroke-width="1.3"/><rect x="690" y="295" width="55" height="135" fill="#EBF4F6" stroke="#1A1A1A" stroke-width="1.3"/><rect x="780" y="295" width="55" height="135" fill="#EBF4F6" stroke="#1A1A1A" stroke-width="1.3"/>
+      <rect x="160" y="430" width="700" height="16" fill="#B89B72" opacity="0.35"/>
+    
+  <!-- Title Block -->
+  <line x1="24" y1="556" x2="976" y2="556" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="42" y="580" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1A1A1A">04 / ARBA MINCH ECO-RESORT  —  LONGITUDINAL ARCHITECTURAL SECTION A–A</text>
+  <text x="958" y="580" text-anchor="end" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#5A5A5A">SCALE 1 : 100  |  ILILI TAJUDIN</text>
+</svg>

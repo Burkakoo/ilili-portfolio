@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620">
+  <rect width="1000" height="620" fill="#FFFFFF"/>
+  <rect x="24" y="24" width="952" height="572" fill="none" stroke="#E5E2DC" stroke-width="1.5"/>
+  
+    
+      <line x1="140" y1="95" x2="140" y2="520" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="140" cy="80" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="140" y="84" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">A</text>
+    
+      <line x1="360" y1="95" x2="360" y2="520" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="360" cy="80" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="360" y="84" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">B</text>
+    
+      <line x1="580" y1="95" x2="580" y2="520" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="580" cy="80" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="580" y="84" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">C</text>
+    
+      <line x1="860" y1="95" x2="860" y2="520" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="860" cy="80" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="860" y="84" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">D</text>
+    
+    
+      <line x1="95" y1="150" x2="900" y2="150" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="80" cy="150" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="80" y="154" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">1</text>
+    
+      <line x1="95" y1="315" x2="900" y2="315" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="80" cy="315" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="80" y="319" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">2</text>
+    
+      <line x1="95" y1="485" x2="900" y2="485" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="80" cy="485" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="80" y="489" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">3</text>
+    
+  
+  
+      <g>
+        <rect x="130" y="140" width="320" height="200" fill="#FAF9F6" stroke="#1A1A1A" stroke-width="3.2"/>
+        <rect x="135" y="145" width="310" height="190" fill="none" stroke="#5A5A5A" stroke-width="0.8"/>
+        <!-- Door swing detail -->
+        <path d="M 154 340 A 24 24 0 0 1 178 316" fill="none" stroke="#B89B72" stroke-width="1.1"/>
+        <line x1="154" y1="340" x2="154" y2="316" stroke="#1A1A1A" stroke-width="1.4"/>
+        <!-- Structural corner columns -->
+        <rect x="125" y="135" width="10" height="10" fill="#1A1A1A"/>
+        <rect x="445" y="135" width="10" height="10" fill="#1A1A1A"/>
+        <text x="290" y="236" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#1A1A1A">MAIN EXHIBITION HALL</text>
+        <text x="290" y="255" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="500" fill="#8C6D46">COLUMN-FREE 1,800 m²</text>
+      </g>
+      <g>
+        <rect x="450" y="140" width="180" height="340" fill="#FAF9F6" stroke="#1A1A1A" stroke-width="3.2"/>
+        <rect x="455" y="145" width="170" height="330" fill="none" stroke="#5A5A5A" stroke-width="0.8"/>
+        <!-- Door swing detail -->
+        <path d="M 474 480 A 24 24 0 0 1 498 456" fill="none" stroke="#B89B72" stroke-width="1.1"/>
+        <line x1="474" y1="480" x2="474" y2="456" stroke="#1A1A1A" stroke-width="1.4"/>
+        <!-- Structural corner columns -->
+        <rect x="445" y="135" width="10" height="10" fill="#1A1A1A"/>
+        <rect x="625" y="135" width="10" height="10" fill="#1A1A1A"/>
+        <text x="540" y="306" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#1A1A1A">CONFLUENCE FOYER</text>
+        <text x="540" y="325" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="500" fill="#8C6D46">OCULUS ATRIUM</text>
+      </g>
+      <g>
+        <rect x="630" y="140" width="240" height="200" fill="#FAF9F6" stroke="#1A1A1A" stroke-width="3.2"/>
+        <rect x="635" y="145" width="230" height="190" fill="none" stroke="#5A5A5A" stroke-width="0.8"/>
+        <!-- Door swing detail -->
+        <path d="M 654 340 A 24 24 0 0 1 678 316" fill="none" stroke="#B89B72" stroke-width="1.1"/>
+        <line x1="654" y1="340" x2="654" y2="316" stroke="#1A1A1A" stroke-width="1.4"/>
+        <!-- Structural corner columns -->
+        <rect x="625" y="135" width="10" height="10" fill="#1A1A1A"/>
+        <rect x="865" y="135" width="10" height="10" fill="#1A1A1A"/>
+        <text x="750" y="236" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#1A1A1A">1,200-SEAT PLENARY</text>
+        <text x="750" y="255" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="500" fill="#8C6D46">ACOUSTIC SHELL</text>
+      </g>
+      <g>
+        <rect x="130" y="340" width="320" height="140" fill="#FAF9F6" stroke="#1A1A1A" stroke-width="3.2"/>
+        <rect x="135" y="345" width="310" height="130" fill="none" stroke="#5A5A5A" stroke-width="0.8"/>
+        <!-- Door swing detail -->
+        <path d="M 154 480 A 24 24 0 0 1 178 456" fill="none" stroke="#B89B72" stroke-width="1.1"/>
+        <line x1="154" y1="480" x2="154" y2="456" stroke="#1A1A1A" stroke-width="1.4"/>
+        <!-- Structural corner columns -->
+        <rect x="125" y="335" width="10" height="10" fill="#1A1A1A"/>
+        <rect x="445" y="335" width="10" height="10" fill="#1A1A1A"/>
+        <text x="290" y="406" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#1A1A1A">EXHIBITION BAYS B &amp; C</text>
+        <text x="290" y="425" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="500" fill="#8C6D46">MODULAR PARTITIONS</text>
+      </g>
+      <g>
+        <rect x="630" y="340" width="240" height="140" fill="#FAF9F6" stroke="#1A1A1A" stroke-width="3.2"/>
+        <rect x="635" y="345" width="230" height="130" fill="none" stroke="#5A5A5A" stroke-width="0.8"/>
+        <!-- Door swing detail -->
+        <path d="M 654 480 A 24 24 0 0 1 678 456" fill="none" stroke="#B89B72" stroke-width="1.1"/>
+        <line x1="654" y1="480" x2="654" y2="456" stroke="#1A1A1A" stroke-width="1.4"/>
+        <!-- Structural corner columns -->
+        <rect x="625" y="335" width="10" height="10" fill="#1A1A1A"/>
+        <rect x="865" y="335" width="10" height="10" fill="#1A1A1A"/>
+        <text x="750" y="406" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#1A1A1A">VIP &amp; PRESS SUITES</text>
+        <text x="750" y="425" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="500" fill="#8C6D46">BACK OF HOUSE</text>
+      </g>
+  <!-- Dimension line bottom -->
+  <line x1="140" y1="538" x2="860" y2="538" stroke="#5A5A5A" stroke-width="1"/>
+  <line x1="140" y1="532" x2="140" y2="544" stroke="#5A5A5A" stroke-width="1"/>
+  <line x1="860" y1="532" x2="860" y2="544" stroke="#5A5A5A" stroke-width="1"/>
+  <text x="500" y="532" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5A5A5A">TOTAL STRUCTURAL SPAN — ARCHITECTURAL CAD DRAWING</text>
+  <!-- Title Block -->
+  <line x1="24" y1="556" x2="976" y2="556" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="42" y="580" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1A1A1A">03 / CONVENTION &amp; EXHIBITION CENTER  —  GROUND FLOOR EXHIBITION &amp; PLENARY PLAN</text>
+  <text x="958" y="580" text-anchor="end" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#5A5A5A">SCALE 1 : 250  |  ILILI TAJUDIN</text>
+  <!-- North Arrow -->
+  <g transform="translate(928, 78)">
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#1A1A1A" stroke-width="1.2"/>
+    <polygon points="0,-13 5,6 0,2 -5,6" fill="#1A1A1A"/>
+    <text x="0" y="28" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#1A1A1A">N</text>
+  </g>
+</svg>

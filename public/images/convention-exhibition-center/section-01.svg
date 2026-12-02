@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620">
+  <rect width="1000" height="620" fill="#FFFFFF"/>
+  <rect x="24" y="24" width="952" height="572" fill="none" stroke="#E5E2DC" stroke-width="1.5"/>
+  <!-- Level Datum Lines -->
+  
+    <line x1="70" y1="430" x2="930" y2="430" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+    <text x="65" y="434" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#5A5A5A">±0.00 GL</text>
+  
+    <line x1="70" y1="350" x2="930" y2="350" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+    <text x="65" y="354" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#5A5A5A">+3.60 FL1</text>
+  
+    <line x1="70" y1="270" x2="930" y2="270" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+    <text x="65" y="274" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#5A5A5A">+7.20 FL2</text>
+  
+    <line x1="70" y1="190" x2="930" y2="190" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+    <text x="65" y="194" text-anchor="end" font-family="sans-serif" font-size="9.5" font-weight="600" fill="#5A5A5A">+10.80 ROOF</text>
+  
+  <!-- Ground Line -->
+  <line x1="70" y1="430" x2="930" y2="430" stroke="#1A1A1A" stroke-width="3.6"/>
+  
+      <path d="M 110 430 Q 340 165 510 220 Q 700 130 890 430" fill="#F3F0EA" stroke="#1A1A1A" stroke-width="3.2"/>
+      <path d="M 150 430 Q 340 205 510 250 Q 690 175 850 430" fill="none" stroke="#B89B72" stroke-width="1.8" stroke-dasharray="5 3"/>
+      <ellipse cx="520" cy="202" rx="95" ry="26" fill="#E6F0F5" stroke="#1A1A1A" stroke-width="2"/>
+      <line x1="110" y1="365" x2="890" y2="365" stroke="#5A5A5A" stroke-width="1.2"/>
+      <line x1="220" y1="245" x2="220" y2="430" stroke="#CBD5E1" stroke-width="1"/><line x1="320" y1="245" x2="320" y2="430" stroke="#CBD5E1" stroke-width="1"/><line x1="420" y1="245" x2="420" y2="430" stroke="#CBD5E1" stroke-width="1"/><line x1="520" y1="245" x2="520" y2="430" stroke="#CBD5E1" stroke-width="1"/><line x1="620" y1="245" x2="620" y2="430" stroke="#CBD5E1" stroke-width="1"/><line x1="720" y1="245" x2="720" y2="430" stroke="#CBD5E1" stroke-width="1"/><line x1="810" y1="245" x2="810" y2="430" stroke="#CBD5E1" stroke-width="1"/>
+    
+  <!-- Title Block -->
+  <line x1="24" y1="556" x2="976" y2="556" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="42" y="580" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1A1A1A">03 / CONVENTION &amp; EXHIBITION CENTER  —  LONGITUDINAL ARCHITECTURAL SECTION A–A</text>
+  <text x="958" y="580" text-anchor="end" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#5A5A5A">SCALE 1 : 250  |  ILILI TAJUDIN</text>
+</svg>

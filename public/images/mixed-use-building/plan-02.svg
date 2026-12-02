@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620">
+  <rect width="1000" height="620" fill="#FFFFFF"/>
+  <rect x="24" y="24" width="952" height="572" fill="none" stroke="#E5E2DC" stroke-width="1.5"/>
+  
+    
+      <line x1="140" y1="95" x2="140" y2="520" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="140" cy="80" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="140" y="84" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">A</text>
+    
+      <line x1="360" y1="95" x2="360" y2="520" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="360" cy="80" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="360" y="84" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">B</text>
+    
+      <line x1="580" y1="95" x2="580" y2="520" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="580" cy="80" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="580" y="84" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">C</text>
+    
+      <line x1="860" y1="95" x2="860" y2="520" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="860" cy="80" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="860" y="84" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">D</text>
+    
+    
+      <line x1="95" y1="150" x2="900" y2="150" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="80" cy="150" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="80" y="154" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">1</text>
+    
+      <line x1="95" y1="315" x2="900" y2="315" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="80" cy="315" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="80" y="319" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">2</text>
+    
+      <line x1="95" y1="485" x2="900" y2="485" stroke="#CBD5E1" stroke-width="0.9" stroke-dasharray="6 4"/>
+      <circle cx="80" cy="485" r="13" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.2"/>
+      <text x="80" y="489" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1A1A1A">3</text>
+    
+  
+  
+      <g>
+        <rect x="140" y="150" width="260" height="170" fill="#FAF9F6" stroke="#1A1A1A" stroke-width="3.2"/>
+        <rect x="145" y="155" width="250" height="160" fill="none" stroke="#5A5A5A" stroke-width="0.8"/>
+        <!-- Door swing detail -->
+        <path d="M 164 320 A 24 24 0 0 1 188 296" fill="none" stroke="#B89B72" stroke-width="1.1"/>
+        <line x1="164" y1="320" x2="164" y2="296" stroke="#1A1A1A" stroke-width="1.4"/>
+        <!-- Structural corner columns -->
+        <rect x="135" y="145" width="10" height="10" fill="#1A1A1A"/>
+        <rect x="395" y="145" width="10" height="10" fill="#1A1A1A"/>
+        <text x="270" y="231" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#1A1A1A">OFFICE SUITE A</text>
+        <text x="270" y="250" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="500" fill="#8C6D46">110 m²</text>
+      </g>
+      <g>
+        <rect x="400" y="150" width="200" height="170" fill="#FAF9F6" stroke="#1A1A1A" stroke-width="3.2"/>
+        <rect x="405" y="155" width="190" height="160" fill="none" stroke="#5A5A5A" stroke-width="0.8"/>
+        <!-- Door swing detail -->
+        <path d="M 424 320 A 24 24 0 0 1 448 296" fill="none" stroke="#B89B72" stroke-width="1.1"/>
+        <line x1="424" y1="320" x2="424" y2="296" stroke="#1A1A1A" stroke-width="1.4"/>
+        <!-- Structural corner columns -->
+        <rect x="395" y="145" width="10" height="10" fill="#1A1A1A"/>
+        <rect x="595" y="145" width="10" height="10" fill="#1A1A1A"/>
+        <text x="500" y="231" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#1A1A1A">SKY BRIDGE</text>
+        <text x="500" y="250" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="500" fill="#8C6D46">VOID BELOW</text>
+      </g>
+      <g>
+        <rect x="600" y="150" width="260" height="170" fill="#FAF9F6" stroke="#1A1A1A" stroke-width="3.2"/>
+        <rect x="605" y="155" width="250" height="160" fill="none" stroke="#5A5A5A" stroke-width="0.8"/>
+        <!-- Door swing detail -->
+        <path d="M 624 320 A 24 24 0 0 1 648 296" fill="none" stroke="#B89B72" stroke-width="1.1"/>
+        <line x1="624" y1="320" x2="624" y2="296" stroke="#1A1A1A" stroke-width="1.4"/>
+        <!-- Structural corner columns -->
+        <rect x="595" y="145" width="10" height="10" fill="#1A1A1A"/>
+        <rect x="855" y="145" width="10" height="10" fill="#1A1A1A"/>
+        <text x="730" y="231" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#1A1A1A">2-BR APARTMENT 01</text>
+        <text x="730" y="250" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="500" fill="#8C6D46">118 m²</text>
+      </g>
+      <g>
+        <rect x="140" y="320" width="260" height="170" fill="#FAF9F6" stroke="#1A1A1A" stroke-width="3.2"/>
+        <rect x="145" y="325" width="250" height="160" fill="none" stroke="#5A5A5A" stroke-width="0.8"/>
+        <!-- Door swing detail -->
+        <path d="M 164 490 A 24 24 0 0 1 188 466" fill="none" stroke="#B89B72" stroke-width="1.1"/>
+        <line x1="164" y1="490" x2="164" y2="466" stroke="#1A1A1A" stroke-width="1.4"/>
+        <!-- Structural corner columns -->
+        <rect x="135" y="315" width="10" height="10" fill="#1A1A1A"/>
+        <rect x="395" y="315" width="10" height="10" fill="#1A1A1A"/>
+        <text x="270" y="401" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#1A1A1A">OFFICE SUITE B</text>
+        <text x="270" y="420" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="500" fill="#8C6D46">104 m²</text>
+      </g>
+      <g>
+        <rect x="400" y="320" width="200" height="170" fill="#FAF9F6" stroke="#1A1A1A" stroke-width="3.2"/>
+        <rect x="405" y="325" width="190" height="160" fill="none" stroke="#5A5A5A" stroke-width="0.8"/>
+        <!-- Door swing detail -->
+        <path d="M 424 490 A 24 24 0 0 1 448 466" fill="none" stroke="#B89B72" stroke-width="1.1"/>
+        <line x1="424" y1="490" x2="424" y2="466" stroke="#1A1A1A" stroke-width="1.4"/>
+        <!-- Structural corner columns -->
+        <rect x="395" y="315" width="10" height="10" fill="#1A1A1A"/>
+        <rect x="595" y="315" width="10" height="10" fill="#1A1A1A"/>
+        <text x="500" y="401" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#1A1A1A">LIFT &amp; CORRIDOR</text>
+        <text x="500" y="420" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="500" fill="#8C6D46">CIRCULATION</text>
+      </g>
+      <g>
+        <rect x="600" y="320" width="260" height="170" fill="#FAF9F6" stroke="#1A1A1A" stroke-width="3.2"/>
+        <rect x="605" y="325" width="250" height="160" fill="none" stroke="#5A5A5A" stroke-width="0.8"/>
+        <!-- Door swing detail -->
+        <path d="M 624 490 A 24 24 0 0 1 648 466" fill="none" stroke="#B89B72" stroke-width="1.1"/>
+        <line x1="624" y1="490" x2="624" y2="466" stroke="#1A1A1A" stroke-width="1.4"/>
+        <!-- Structural corner columns -->
+        <rect x="595" y="315" width="10" height="10" fill="#1A1A1A"/>
+        <rect x="855" y="315" width="10" height="10" fill="#1A1A1A"/>
+        <text x="730" y="401" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#1A1A1A">2-BR APARTMENT 02</text>
+        <text x="730" y="420" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="500" fill="#8C6D46">118 m²</text>
+      </g>
+  <!-- Dimension line bottom -->
+  <line x1="140" y1="538" x2="860" y2="538" stroke="#5A5A5A" stroke-width="1"/>
+  <line x1="140" y1="532" x2="140" y2="544" stroke="#5A5A5A" stroke-width="1"/>
+  <line x1="860" y1="532" x2="860" y2="544" stroke="#5A5A5A" stroke-width="1"/>
+  <text x="500" y="532" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#5A5A5A">TOTAL STRUCTURAL SPAN — ARCHITECTURAL CAD DRAWING</text>
+  <!-- Title Block -->
+  <line x1="24" y1="556" x2="976" y2="556" stroke="#1A1A1A" stroke-width="1.2"/>
+  <text x="42" y="580" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1A1A1A">01 / MIXED-USE BUILDING  —  TYPICAL OFFICE &amp; RESIDENTIAL FLOOR PLAN</text>
+  <text x="958" y="580" text-anchor="end" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#5A5A5A">SCALE 1 : 200  |  ILILI TAJUDIN</text>
+  <!-- North Arrow -->
+  <g transform="translate(928, 78)">
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#1A1A1A" stroke-width="1.2"/>
+    <polygon points="0,-13 5,6 0,2 -5,6" fill="#1A1A1A"/>
+    <text x="0" y="28" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" fill="#1A1A1A">N</text>
+  </g>
+</svg>
